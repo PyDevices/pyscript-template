@@ -48,3 +48,4 @@ paint. The picture at the top of this page is that app after four strokes.
 [Docs](https://github.com/PyDevices/pyscript-template/blob/main/docs/index.md) · [Examples](https://gallery.omnipython.org/) · [Roadmap](ROADMAP.md)
 
 Made by [PyDevices](https://pydevices.com).
+
